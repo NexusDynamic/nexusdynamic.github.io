@@ -4,3 +4,5 @@ allowBuilds:
 onlyBuiltDependencies:
   - '@tailwindcss/oxide'
   - esbuild
+overrides:
+  pnpm@>=12.0.0 <12.10.0: ^12.10.0

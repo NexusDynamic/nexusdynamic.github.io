@@ -14,8 +14,9 @@
 					<a
 						href={link.href}
 						class="block rounded-md px-1.5 py-1.5 whitespace-nowrap text-zinc-300 hover:bg-white/5 hover:text-white sm:px-2"
-						>{link.label}</a
 					>
+						{link.label}
+					</a>
 				</li>
 			{/each}
 			<li class="hidden sm:block">

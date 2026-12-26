@@ -19,8 +19,9 @@
 					target="_blank"
 					rel="noopener noreferrer"
 					class="font-medium text-brand-300 underline-offset-4 hover:text-brand-400 hover:underline"
-					>{link.label}</a
 				>
+					{link.label}
+				</a>
 			</li>
 		{/each}
 	</ul>

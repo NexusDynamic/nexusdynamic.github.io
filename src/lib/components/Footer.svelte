@@ -17,9 +17,9 @@
 		</ul>
 		<p>
 			Using liblsl.dart in your research? Please cite:
-			<a href={site.citation.href} class="text-brand-300 hover:text-brand-400"
-				>{site.citation.text}</a
-			>
+			<a href={site.citation.href} class="text-brand-300 hover:text-brand-400">
+				{site.citation.text}
+			</a>
 		</p>
 	</div>
 </footer>
